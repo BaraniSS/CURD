@@ -86,8 +86,8 @@ urlpatterns = [
 
 
 ## OUTPUT
-![alt text](<Screenshot 2026-11-03 125247.png>)
-![alt text](<Screenshot 2026-11-03 125323.png>)
+<img width="1917" height="1197" alt="image" src="https://github.com/user-attachments/assets/f0da726e-70e8-4584-84a7-9f91e2a0297d" />
+<img width="1586" height="992" alt="Student CRUD Page with Barani SS" src="https://github.com/user-attachments/assets/b67ea0ad-b7d3-42fd-99c0-345b284fa2a4" />
 
 
 
