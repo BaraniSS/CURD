@@ -87,7 +87,7 @@ urlpatterns = [
 
 ## OUTPUT
 <img width="1917" height="1197" alt="image" src="https://github.com/user-attachments/assets/f0da726e-70e8-4584-84a7-9f91e2a0297d" />
-<img width="1586" height="992" alt="Student CRUD Page with Barani SS" src="https://github.com/user-attachments/assets/b67ea0ad-b7d3-42fd-99c0-345b284fa2a4" />
+<img width="1280" height="800" alt="Gemini_Generated_Image_msnjz8msnjz8msnj" src="https://github.com/user-attachments/assets/32f61e92-a1ef-498b-ab21-80235a294eaf" />
 
 
 
